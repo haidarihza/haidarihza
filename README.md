@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Hi, I'm Haidar Ihzaulhaq
 
-<!--
-**haidarihza/haidarihza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate software engineer with a strong focus on fullstack development. My expertise spans both frontend and backend technologies:
 
-Here are some ideas to get you started:
+### 🖥 Frontend
+- **React** (with a mix of **Vue** & **Vite**)
+- Styling with **TailwindUI** & **MaterialUI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Backend
+- **NodeJS** & **ExpressJS**
+- **Python** with **Django**
+- **Go** using the **Gin** framework
+
+> **"First make it done, then let it shine."**
+
+---
+Feel free to connect or reach out if you'd like to collaborate!
